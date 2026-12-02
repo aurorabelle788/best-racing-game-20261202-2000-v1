@@ -1,0 +1,33 @@
+/* Emberline GP — page chrome. The game itself is drawn on the canvas;
+   this stylesheet only centres it on a dark page and keeps it legible. */
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #0c1118;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game {
+  display: block;
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  touch-action: none;
+  background: #3f7a34;
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+}
+
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
